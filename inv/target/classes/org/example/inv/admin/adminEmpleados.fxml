@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.inv.admin.AdminEmpleados">
+    <TableView fx:id="tablaEmpleados" layoutX="58.0" layoutY="63.0" prefHeight="300" prefWidth="500" stylesheets="@../../../../styles/styleTable.css" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="65.0" AnchorPane.rightAnchor="65.0" AnchorPane.topAnchor="50.0">
+
+        <columns>
+            <TableColumn fx:id="colNomEmp" prefWidth="166" text="Nombre del empleado" />
+            <TableColumn fx:id="colUsuarioEmp" prefWidth="166" text="Usuario" />
+            <TableColumn fx:id="colContra" prefWidth="166" text="Contraseña" />
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+    </TableView>
+
+</AnchorPane>

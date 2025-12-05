@@ -1,0 +1,55 @@
+.root {
+    -fx-font-family: 'Roboto';
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #000000;
+    -fx-font-size: 20px;
+    -fx-alignment: center;
+}
+/* Estilo general de la tabla */
+.table-view {
+    -fx-background-color: #F1F3FF;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5px;
+}
+
+/* Encabezados de columna */
+.table-view .column-header {
+    -fx-background-color: #F1F3FF;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-border-width: 0 0 1px 0;
+    -fx-border-color: #6D71C0;
+}
+
+/* Celdas de la tabla */
+.table-view .table-cell {
+    -fx-font-size: 20px;
+    -fx-padding: 15px;
+    -fx-border-width: 0 0 1px 0;
+    -fx-border-color: #e0e0e0;
+    -fx-text-fill: #000000;
+}
+
+/* Filas alternadas (zebra striping) */
+.table-row-cell:odd {
+    -fx-background-color: #F1F3FF;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #F1F3FF;
+}
+
+
+
+/* Scrollbar de la tabla */
+.table-view .scroll-bar:horizontal,
+.table-view .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.table-view .scroll-bar .thumb {
+    -fx-background-color: #c1c1c1;
+}

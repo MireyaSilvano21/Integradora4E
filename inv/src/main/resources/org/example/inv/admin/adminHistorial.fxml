@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.inv.admin.AdminHistorial">
+    <TableView fx:id="tablaHistorial" layoutX="58.0" layoutY="63.0" prefHeight="300" prefWidth="500" stylesheets="@../../../../styles/styleTable.css" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="65.0" AnchorPane.rightAnchor="65.0" AnchorPane.topAnchor="50.0">
+
+        <columns>
+            <TableColumn fx:id="colProduct" prefWidth="166" text="Producto" />
+            <TableColumn fx:id="colMarca" prefWidth="166" text="Marca" />
+            <TableColumn fx:id="colCantDisponible" prefWidth="166" text="Cantidad disponible" />
+            <TableColumn fx:id="colCantVendida" prefWidth="75.0" text="Cantidad vendida" />
+            <TableColumn prefWidth="75.0" text="Total" />
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+    </TableView>
+
+</AnchorPane>

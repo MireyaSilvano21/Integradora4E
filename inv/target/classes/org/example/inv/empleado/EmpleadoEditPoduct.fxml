@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.inv.empleado.EmpleadoEditPoduct"
+            prefHeight="400.0" prefWidth="600.0">
+    <children>
+        <Pane layoutX="304.0" layoutY="45.0" prefHeight="688.0" prefWidth="532.0" style="-fx-background-color: #CDCED4; -fx-background-radius: 20;" stylesheets="@../../../../styles/fonts.css">
+            <children>
+                <Button fx:id="RegistrarProduct" layoutX="210.0" layoutY="601.0" mnemonicParsing="false" onMouseClicked="#mandarRegistro" style="-fx-background-color: #4A5BAF;" text="Registrar" textFill="WHITE">
+                    <font>
+                        <Font size="24.0" />
+                    </font></Button>
+                <TextField fx:id="nomProduct" layoutX="131.0" layoutY="169.0" prefHeight="43.0" prefWidth="280.0" styleClass="paragraph" />
+                <TextField fx:id="PrecioP" layoutX="131.0" layoutY="432.0" prefHeight="43.0" prefWidth="280.0" styleClass="paragraph" />
+                <TextField fx:id="marcaP" layoutX="131.0" layoutY="256.0" prefHeight="43.0" prefWidth="280.0" styleClass="paragraph" />
+                <TextField fx:id="cantidadP" layoutX="131.0" layoutY="342.0" prefHeight="43.0" prefWidth="280.0" styleClass="paragraph" />
+                <Label layoutX="131.0" layoutY="226.0" styleClass="paragraph" text="Marca del producto" textFill="#0b0b0b" />
+                <Label layoutX="131.0" layoutY="313.0" styleClass="paragraph" text="Cantidad del producto" textFill="#0b0b0b" />
+                <Label layoutX="131.0" layoutY="139.0" styleClass="paragraph" text="Nombre del producto" textFill="#0b0b0b" />
+                <Label layoutX="131.0" layoutY="401.0" styleClass="paragraph" text="Precio" textFill="#0b0b0b" />
+                <Label layoutX="101.0" layoutY="29.0" styleClass="h3-text" text="Registro de Productos" textFill="#0b0b0b">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Label>
+                <Button layoutX="472.0" layoutY="4.0" mnemonicParsing="false" onMouseClicked="#cancelarRegistro" prefHeight="51.0" prefWidth="60.0" style="-fx-background-color: #CDCED4; -fx-background-radius: 20;" styleClass="h4-text" text="X">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+
+
+            </children></Pane>
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../styles/fonts.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.inv.admin.AdminVenta">
+   <children>
+      <Pane layoutX="33.0" layoutY="35.0" prefHeight="350.0" prefWidth="251.0" style="-fx-background-color: #CDCED4;">
+         <children>
+            <ChoiceBox layoutX="41.0" layoutY="54.0" prefWidth="150.0" />
+            <Button layoutX="119.0" layoutY="298.0" mnemonicParsing="false" style="-fx-background-color: #4A5BAF;" styleClass="form-text" text="Realizar venta" />
+            <Label layoutX="41.0" layoutY="27.0" styleClass="ini-text" text="Producto" />
+            <TextField layoutX="42.0" layoutY="115.0" />
+            <Label layoutX="42.0" layoutY="91.0" styleClass="ini-text" text="Cantidad" />
+            <Label layoutX="42.0" layoutY="152.0" styleClass="ini-text" text="Precio Unitario" />
+            <TextField layoutX="42.0" layoutY="184.0" />
+            <TextField layoutX="42.0" layoutY="235.0" />
+            <Label layoutX="41.0" layoutY="214.0" styleClass="ini-text" text="Total" />
+            <Button layoutX="37.0" layoutY="298.0" mnemonicParsing="false" text="Cancelar" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

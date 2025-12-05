@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.inv.empleado.EmpleadoProducto"
+            prefHeight="400.0" prefWidth="600.0">
+    <Button fx:id="btnCrear" layoutX="538.0" layoutY="339.0" mnemonicParsing="false" onMouseClicked="#irTablon" prefHeight="75.0" prefWidth="75.0" style="-fx-background-color: #4A5BAF; -fx-background-radius: 50;" text="+" textFill="WHITE" AnchorPane.bottomAnchor="15.0" AnchorPane.rightAnchor="15.0">
+        <font>
+            <Font size="36.0" />
+        </font></Button>
+    <TableView fx:id="tablaProductosEmp" layoutX="58.0" layoutY="63.0" prefHeight="300" prefWidth="500" stylesheets="@../../../../styles/styleTable.css" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="65.0" AnchorPane.rightAnchor="65.0" AnchorPane.topAnchor="50.0">
+
+        <columns>
+            <TableColumn fx:id="colProduct" prefWidth="166" text="Producto" />
+            <TableColumn fx:id="colMarca" prefWidth="166" text="Marca" />
+            <TableColumn fx:id="colCantidad" prefWidth="166" text="Cantidad disponible" />
+            <TableColumn fx:id="colPrecio" prefWidth="75.0" text="Precio" />
+            <TableColumn fx:id="colEdit" prefWidth="75.0" text="Editar" />
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+    </TableView>
+
+</AnchorPane>

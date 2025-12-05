@@ -1,0 +1,95 @@
+.root {
+    -fx-font-family: 'Roboto';
+    -fx-background-color: #ffffff;
+}
+
+/* Estilo Body */
+.body-text {
+    -fx-font-size: 20px;
+    -fx-line-spacing: 30px;
+    -fx-text-fill: #000000;
+}
+.body-text-white {
+    -fx-font-size: 20px;
+    -fx-line-spacing: 30px;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Estilo H1 */
+.h1-text {
+    -fx-font-size: 60px;
+    -fx-line-spacing: 63px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+/* Estilo H2 */
+.h2-text {
+    -fx-font-size: 45px;
+    -fx-line-spacing: 56.3px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+/* Estilo H3 */
+.h3-text {
+    -fx-font-size: 35px;
+    -fx-line-spacing: 43.8px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+/* Estilo H4 */
+.h4-text {
+    -fx-font-size: 22.5px;
+    -fx-line-spacing: 28.1px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+/* Estilo Blockquote */
+.blockquote-text {
+    -fx-font-size: 30px;
+    -fx-line-spacing: 43.7px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+    -fx-border-color: #dddddd;
+    -fx-border-width: 0 0 0 4px;
+    -fx-padding: 0 0 0 15px;
+}
+
+/* Estilo para párrafos regulares */
+.paragraph {
+    -fx-font-size: 20px;
+    -fx-line-spacing: 30px;
+    -fx-text-fill: #000000;
+    -fx-wrap-text: true;
+}
+.paragraph-white{
+    -fx-font-size: 20px;
+    -fx-line-spacing: 30px;
+    -fx-text-fill: #FFFFFF;
+    -fx-wrap-text: true;
+}
+
+.h3-tex-white {
+    -fx-font-size: 35px;
+    -fx-line-spacing: 43.8px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.h4-text-white {
+    -fx-font-size: 22.5px;
+    -fx-line-spacing: 28.1px;
+    -fx-text-fill: #FFFFFF;
+}
+
+.ini-text {
+    -fx-font-size: 12px;
+    -fx-text-fill: #000000;
+}
+.form-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #FFFFFF;
+}

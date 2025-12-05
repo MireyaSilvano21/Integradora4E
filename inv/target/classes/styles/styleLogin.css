@@ -1,0 +1,55 @@
+/* Panel izquierdo */
+.leftPane {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0a3578, #1976d2);
+    -fx-alignment: center;
+}
+
+/* TextFields */
+.text-field, .password-field {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-pref-width: 15em;
+    -fx-pref-height: 2.5em;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+    -fx-background-color: #E4E7F6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 2, 0.1, 0, 2);
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #4A5BAF;
+    -fx-border-width: 2;
+}
+.text-field-icon {
+    -fx-background-image: url("../img/personLog.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: 6px center;
+    -fx-background-size: 16px;
+    -fx-padding: 0 0 0 26px; /* Espacio a la izquierda para el ícono */
+}
+.password-field-icon {
+    -fx-background-image: url("../img/lock.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: 6px center;
+    -fx-background-size: 16px;
+    -fx-padding: 0 0 0 26px; /* Espacio a la izquierda para el ícono */
+}
+
+
+/* Botón Ingresar */
+.loginButton {
+    -fx-background-color: #4A5BAF;
+    -fx-border-color: #4A5BAF;
+    -fx-text-fill: white;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 6 20;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.loginButton:hover {
+    -fx-background-color: #4A5BAF;
+    -fx-text-fill: white;
+}

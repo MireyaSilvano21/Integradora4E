@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.inv.empleado.EmpleadoMenu">
+
+    <left>
+        <AnchorPane prefHeight="470.0" prefWidth="224.0" style="-fx-background-color: #4A5BAF;" stylesheets="@../../../../styles/buttonMenu.css" BorderPane.alignment="CENTER">
+            <children>
+                <Button layoutX="4.0" layoutY="4.0" mnemonicParsing="false" prefHeight="79.0" prefWidth="83.0" style="-fx-background-color: #918ef4; -fx-background-radius: 50;" />
+
+                <Button fx:id="btnProductos" layoutY="106.0" mnemonicParsing="false" onAction="#Productos" prefHeight="80.0" prefWidth="220.0" text="Productos" textFill="WHITE" />
+                <Button fx:id="btnHistorial" layoutY="189.0" mnemonicParsing="false" onAction="#Historial" prefHeight="80.0" prefWidth="220.0" text="Historial" textFill="WHITE" />
+                <Button fx:id="btnVentas" layoutY="272.0" mnemonicParsing="false" onAction="#Ventas" prefHeight="80.0" prefWidth="220.0" text="Empleados" textFill="WHITE" />
+
+                <Label layoutX="91.0" layoutY="28.0" styleClass="paragraph-white" stylesheets="@../../../../styles/fonts.css" text="Empleado" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font></Label>
+                <Button layoutX="114.8" layoutY="400.2" mnemonicParsing="false" onMouseClicked="#salirAdmin" text="Salir" textFill="WHITE" AnchorPane.bottomAnchor="-41.0" AnchorPane.rightAnchor="6.0">
+                    <graphic>
+                        <ImageView fitHeight="38.0" fitWidth="34.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../../../../img/salida.png" />
+                            </image>
+                        </ImageView>
+                    </graphic>
+                </Button>
+            </children>
+        </AnchorPane>
+    </left>
+    <center>
+        <AnchorPane fx:id="contenedorCentral" layoutX="183.0" prefHeight="494.0" prefWidth="376.0" BorderPane.alignment="CENTER" />
+    </center>
+
+</BorderPane>
